@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Yeral
 
-- 🎓 **Computer Engineering student** (2nd year) at UNJFSC.
+- 🎓 **Computer Engineering student** at UNJFSC.
 - 🛠️ Currently building with **Next.js**, **TypeScript**, and **n8n** automation.
 - ☕ I'm a **night owl**; my brain usually compiles better after midnight.
 - ⚡ **Fun facts:**
